@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: rio-indio
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
+    headers:
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=3600

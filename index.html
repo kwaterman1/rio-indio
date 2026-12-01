@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Río Indio: mapa social del área del embalse</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Mapa social preliminar del área del embalse de Río Indio: situación actual, prevista y verificada de los hogares y corregimientos.">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="tablero.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div id="dash-root">
+<nav class="vw-tabs" aria-label="Secciones">
+  <button type="button" data-tab="resumen" aria-selected="true">Resumen</button>
+  <button type="button" data-tab="mapa" aria-selected="false">Mapa social</button>
+  <button type="button" data-tab="datos" aria-selected="false">Datos para la ACP</button>
+</nav>
+
+<!-- ===================== RESUMEN ===================== -->
+<section id="resumen" class="mz" lang="es">
+  <header>
+    <div class="kicker">MEF · Viceministerio de Economía · Versión preliminar para la reunión con la ACP</div>
+    <h1>Río Indio: cómo viven hoy las familias del área del embalse</h1>
+    <p class="lead" style="margin-top:8px">El lago multipropósito de Río Indio, de la Autoridad del Canal de Panamá (ACP), cubrirá unas 4,600 hectáreas en Coclé, Colón y Panamá Oeste. La ACP calcula que unas 550 familias (cerca de 2,500 personas) de 38 comunidades tendrán que reasentarse. Este resumen describe la situación de partida de los corregimientos del polígono del proyecto con el Censo 2023, el mapa de pobreza 2023 y los registros administrativos. Se organiza en las mismas áreas que el mapa social: vivienda, agua y saneamiento, educación, salud y medios de vida.</p>
+  </header>
+
+  <div class="tiles" id="kpis"></div>
+
+  <section class="card">
+    <h2>Cómo leer las comparaciones</h2>
+    <p class="muted" style="font-size:var(--cds-font-size-body)">Cada barra compara tres grupos de corregimientos de los distritos de Penonomé, Capira, Donoso y Chagres. <b>Embalse</b>: los ocho corregimientos con inundación o reasentamiento según el polígono del MIVIOT. <b>Influencia</b>: Gobea y Salud, que no se inundan pero quedan sujetos a regulaciones y programas. <b>Resto de los distritos</b>: los demás corregimientos de esos cuatro distritos, incluidas sus cabeceras. Los porcentajes de vivienda y servicios se ponderan por número de viviendas, y los demás por población. Ciricito (túnel de trasvase) no está en el Excel base y queda fuera de los promedios.</p>
+  </section>
+
+  <section>
+    <h2>Pobreza e ingreso</h2>
+    <div class="area"><div class="bars" id="b-pobreza"></div><div id="t-pobreza"></div></div>
+  </section>
+  <section>
+    <h2>Vivienda</h2>
+    <div class="area"><div class="bars" id="b-vivienda"></div><div id="t-vivienda"></div></div>
+  </section>
+  <section>
+    <h2>Agua y saneamiento</h2>
+    <div class="area"><div class="bars" id="b-agua"></div><div id="t-agua"></div></div>
+  </section>
+  <section>
+    <h2>Educación</h2>
+    <div class="area"><div class="bars" id="b-educacion"></div><div id="t-educacion"></div></div>
+  </section>
+  <section>
+    <h2>Salud</h2>
+    <div class="area"><div class="bars" id="b-salud"></div><div id="t-salud"></div></div>
+  </section>
+  <section>
+    <h2>Medios de vida</h2>
+    <div class="area"><div class="bars" id="b-medios"></div><div id="t-medios"></div></div>
+  </section>
+
+  <section class="card">
+    <h2>Lo que hay que conciliar antes de proyectar</h2>
+    <ul class="verd" id="conciliar"></ul>
+  </section>
+</section>
+
+<!-- ===================== MAPA ===================== -->
+<section id="mapa" class="mz" lang="es" hidden>
+  <header>
+    <h1>Mapa social preliminar del área de Río Indio</h1>
+    <p class="lead" style="margin-top:8px">El mapa tiene tres cortes. <b>Situación actual</b>: condiciones de vida por corregimiento con los datos disponibles hoy. <b>Situación prevista</b>: qué parte del territorio cambia con el proyecto y qué falta saber de la ACP. <b>Situación verificada</b>: lo que se medirá después de la reubicación o las intervenciones. Haz clic en un corregimiento para ver su ficha.</p>
+  </header>
+
+  <div class="card">
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Corte del mapa">
+        <button type="button" data-corte="actual" aria-pressed="true">Situación actual</button>
+        <button type="button" data-corte="prevista" aria-pressed="false">Situación prevista</button>
+        <button type="button" data-corte="verificada" aria-pressed="false">Situación verificada</button>
+      </div>
+      <label id="lbl-area">Área
+        <select class="dash-select" id="f-area" aria-label="Área"></select>
+      </label>
+      <label id="lbl-ind">Indicador
+        <select class="dash-select" id="f-ind" aria-label="Indicador"></select>
+      </label>
+    </div>
+    <div class="checks" style="margin-top:var(--cds-gap-md)">
+      <label><input type="checkbox" id="ck-zoom" checked> Acercar al área del proyecto</label>
+      <label><input type="checkbox" id="ck-lbl"> Nombres de corregimientos</label>
+    </div>
+  </div>
+
+  <div class="maplayout">
+    <div class="card">
+      <div class="mapbox" id="mapbox" role="img" aria-label="Mapa de corregimientos del área de Río Indio"></div>
+      <div class="legend" id="leyenda"></div>
+      <p class="note" id="nota-mapa"></p>
+    </div>
+    <aside class="card ficha" id="ficha" aria-live="polite"></aside>
+  </div>
+
+  <section class="card">
+    <h2>Comunidades con impacto según la ACP</h2>
+    <p class="muted" style="margin-bottom:var(--cds-gap-sm)">Lugares poblados que la ACP identificó con impacto permanente, parcial o por actividades conexas (presentación de agosto de 2025), cruzados por nombre con el Censo 2023 y el mapa de pobreza por lugar poblado. Todavía no tienen coordenadas, por eso se listan aquí y no como puntos en el mapa.</p>
+    <div class="filtro">
+      <label class="muted">Impacto
+        <select class="dash-select" id="f-imp" aria-label="Impacto">
+          <option value="">Todos</option><option>Permanente</option><option>Parcial</option><option>Actividades conexas</option>
+        </select>
+      </label>
+      <span class="muted" id="resumen-com"></span>
+    </div>
+    <div class="tblwrap"><table id="tbl-com"></table></div>
+  </section>
+</section>
+
+<!-- ===================== DATOS ===================== -->
+<section id="datos" class="mz" lang="es" hidden>
+  <header>
+    <h1>Qué necesitamos de la ACP</h1>
+    <p class="lead" style="margin-top:8px">La ACP ya levantó la Línea Base Socioeconómica Detallada (LBSD) del tramo medio: 765 hogares y 2,328 personas censados entre julio y diciembre de 2024, con viviendas georreferenciadas en Survey123 y FieldMaps. Para completar la línea base por hogar y proyectar los cambios hacen falta estos datos.</p>
+  </header>
+  <section class="card">
+    <h2>Lista de datos a solicitar</h2>
+    <div class="tblwrap"><table id="tbl-req"></table></div>
+  </section>
+  <div class="twocol">
+    <section class="card">
+      <h2>Opciones de piloto</h2>
+      <div id="piloto"></div>
+    </section>
+    <section class="card">
+      <h2>Convenio de intercambio de información</h2>
+      <div id="convenio"></div>
+    </section>
+  </div>
+  <section class="card">
+    <h2>Fuentes</h2>
+    <ul class="fuentes" id="fuentes"></ul>
+  </section>
+</section>
+
+<footer class="pie">Unidad de Coordinación de Gestión de Proyectos (UCGP), Ministerio de Economía y Finanzas. Versión preliminar, diciembre de 2026. Referencia: <a href="https://situacion-distritos-mina.onrender.com" target="_blank" rel="noopener">situación de los distritos alrededor de la mina</a>.</footer>
+</div>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
