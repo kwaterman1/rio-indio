@@ -22,41 +22,41 @@
     { k: 'medios', t: 'Medios de vida' },
   ];
   const IND = [
-    { k: 'ipm_2023', a: 'pobreza', t: 'Pobreza multidimensional (IPM 2023)', u: '%', w: 'pob', dir: 'bad', res: true, src: 'IPM por corregimiento, Censo 2023' },
-    { k: 'pgen_2023', a: 'pobreza', t: 'Pobreza general por ingreso 2023', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Mapa de pobreza MEF–Banco Mundial 2023' },
-    { k: 'pext_2023', a: 'pobreza', t: 'Pobreza extrema por ingreso 2023', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Mapa de pobreza MEF–Banco Mundial 2023' },
+    { k: 'ipm_2023', a: 'pobreza', t: 'Pobreza multidimensional (IPM 2023)', u: '%', w: 'pob', dir: 'bad', res: true, src: 'MEF, IPM por corregimiento 2023 (base de datos del MEF)' },
+    { k: 'pgen_2023', a: 'pobreza', t: 'Pobreza general por ingreso 2023', u: '%', w: 'pob', dir: 'bad', res: true, src: 'MEF, mapa de pobreza por ingreso 2023 (base de datos del MEF)' },
+    { k: 'pext_2023', a: 'pobreza', t: 'Pobreza extrema por ingreso 2023', u: '%', w: 'pob', dir: 'bad', res: true, src: 'MEF, mapa de pobreza por ingreso 2023 (base de datos del MEF)' },
     { k: 'pinf_gen', a: 'pobreza', t: 'Pobreza infantil 2023', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Mapa de pobreza infantil UNICEF 2023' },
-    { k: 'ingreso_pc', a: 'pobreza', t: 'Ingreso per cápita promedio 2023', u: 'B/.', w: 'pob', dir: 'good', res: true, src: 'Mapa de pobreza MEF–Banco Mundial 2023' },
-    { k: 'mides_x100', a: 'pobreza', t: 'Beneficiarios MIDES por 100 habitantes (2024)', u: '', dec: true, w: 'pob', dir: 'neu', src: 'MIDES, cuarto pago 2024' },
-    { k: 'pct_piso_tierra', a: 'vivienda', t: 'Viviendas con piso de tierra', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_paredes_precarias', a: 'vivienda', t: 'Paredes de quincha, adobe, palma u otros', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_techo_palma', a: 'vivienda', t: 'Techo de palma, paja o penca', u: '%', w: 'viv', dir: 'bad', src: 'Censo 2023' },
-    { k: 'pct_sin_electricidad_red', a: 'vivienda', t: 'Sin electricidad de red', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_panel_solar', a: 'vivienda', t: 'Se alumbra con panel solar propio', u: '%', w: 'viv', dir: 'neu', src: 'Censo 2023' },
-    { k: 'pct_lena', a: 'vivienda', t: 'Cocina con leña', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_vivienda_propia', a: 'vivienda', t: 'Vivienda propia', u: '%', w: 'viv', dir: 'good', src: 'Censo 2023' },
-    { k: 'pct_acueducto', a: 'agua', t: 'Agua de acueducto (IDAAN, comunitario o particular)', u: '%', w: 'viv', dir: 'good', res: true, src: 'Censo 2023' },
-    { k: 'pct_agua_no_mejorada', a: 'agua', t: 'Agua de pozo no protegido, ojo de agua, lluvia o río', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'horas_agua_seca', a: 'agua', t: 'Horas de agua al día en estación seca (con acueducto)', u: 'h', w: 'viv', dir: 'good', src: 'Censo 2023' },
-    { k: 'pct_letrina', a: 'agua', t: 'Servicio sanitario de hueco o letrina', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_sin_sanitario', a: 'agua', t: 'Sin servicio sanitario', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_basura_quema', a: 'agua', t: 'Quema, entierra o bota la basura', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_analfabeta', a: 'educacion', t: 'No sabe leer ni escribir (4 años y más)', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_sin_titulo', a: 'educacion', t: 'Sin ningún título (10 años y más)', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_estudia', a: 'educacion', t: 'Estudia actualmente (4 años y más)', u: '%', w: 'pob', dir: 'good', res: true, src: 'Censo 2023' },
-    { k: 'pct_universitario', a: 'educacion', t: 'Con título universitario (10 años y más)', u: '%', w: 'pob', dir: 'good', src: 'Censo 2023' },
+    { k: 'ingreso_pc', a: 'pobreza', t: 'Ingreso per cápita promedio 2023', u: 'B/.', w: 'pob', dir: 'good', res: true, src: 'MEF, mapa de pobreza por ingreso 2023 (base de datos del MEF)' },
+    { k: 'mides_x100', a: 'pobreza', t: 'Beneficiarios MIDES por 100 habitantes (2024)', u: '', dec: true, w: 'pob', dir: 'neu', src: 'MIDES, cuarto pago 2024 (base de datos del MEF)' },
+    { k: 'pct_piso_tierra', a: 'vivienda', t: 'Viviendas con piso de tierra', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_paredes_precarias', a: 'vivienda', t: 'Paredes de quincha, adobe, palma u otros', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_techo_palma', a: 'vivienda', t: 'Techo de palma, paja o penca', u: '%', w: 'viv', dir: 'bad', src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_sin_electricidad_red', a: 'vivienda', t: 'Sin electricidad de red', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_panel_solar', a: 'vivienda', t: 'Se alumbra con panel solar propio', u: '%', w: 'viv', dir: 'neu', src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_lena', a: 'vivienda', t: 'Cocina con leña', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_vivienda_propia', a: 'vivienda', t: 'Vivienda propia', u: '%', w: 'viv', dir: 'good', src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_acueducto', a: 'agua', t: 'Agua de acueducto (IDAAN, comunitario o particular)', u: '%', w: 'viv', dir: 'good', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_agua_no_mejorada', a: 'agua', t: 'Agua de pozo no protegido, ojo de agua, lluvia o río', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'horas_agua_seca', a: 'agua', t: 'Horas de agua al día en estación seca (con acueducto)', u: 'h', w: 'viv', dir: 'good', src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_letrina', a: 'agua', t: 'Servicio sanitario de hueco o letrina', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_sin_sanitario', a: 'agua', t: 'Sin servicio sanitario', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_basura_quema', a: 'agua', t: 'Quema, entierra o bota la basura', u: '%', w: 'viv', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_analfabeta', a: 'educacion', t: 'No sabe leer ni escribir (4 años y más)', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_sin_titulo', a: 'educacion', t: 'Sin ningún título (10 años y más)', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_estudia', a: 'educacion', t: 'Estudia actualmente (4 años y más)', u: '%', w: 'pob', dir: 'good', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_universitario', a: 'educacion', t: 'Con título universitario (10 años y más)', u: '%', w: 'pob', dir: 'good', src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
     { k: 'escuelas', a: 'educacion', t: 'Centros educativos', u: '', w: null, dir: 'neu', src: 'MEDUCA, matrícula 2026' },
     { k: 'matricula_x1000', a: 'educacion', t: 'Matrícula 2026 por 1,000 habitantes', u: '', dec: true, w: 'pob', dir: 'good', src: 'MEDUCA, matrícula 2026' },
-    { k: 'pct_sin_seguro', a: 'salud', t: 'Sin seguro social', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_discapacidad', a: 'salud', t: 'Con alguna discapacidad', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023' },
+    { k: 'pct_sin_seguro', a: 'salud', t: 'Sin seguro social', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_discapacidad', a: 'salud', t: 'Con alguna discapacidad', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
     { k: 'inst_salud', a: 'salud', t: 'Instalaciones de salud', u: '', w: null, dir: 'neu', src: 'MINSA 2024' },
     { k: 'pct_salud_funciona', a: 'salud', t: 'Instalaciones de salud que funcionan', u: '%', w: null, dir: 'good', src: 'MINSA 2024' },
-    { k: 'pct_ocup_agro', a: 'medios', t: 'Ocupados en agricultura, ganadería y pesca', u: '%', w: 'pob', dir: 'neu', res: true, src: 'Censo 2023' },
-    { k: 'pct_cuenta_propia', a: 'medios', t: 'Ocupados por cuenta propia', u: '%', w: 'pob', dir: 'neu', res: true, src: 'Censo 2023' },
-    { k: 'pct_trab_familiar', a: 'medios', t: 'Trabajadores familiares', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023' },
-    { k: 'pct_sup_sin_titulo', a: 'medios', t: 'Superficie agropecuaria sin título de propiedad', u: '%', w: 'sup', dir: 'bad', res: true, src: 'Censo Agropecuario 2024' },
-    { k: 'explot_ganado', a: 'medios', t: 'Explotaciones con ganado vacuno', u: '', w: null, dir: 'neu', src: 'Censo Agropecuario 2024' },
-    { k: 'pct_nacio_mismo_lugar', a: 'medios', t: 'Su madre vivía en el mismo lugar poblado al nacer', u: '%', w: 'pob', dir: 'neu', src: 'Censo 2023' },
+    { k: 'pct_ocup_agro', a: 'medios', t: 'Ocupados en agricultura, ganadería y pesca', u: '%', w: 'pob', dir: 'neu', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_cuenta_propia', a: 'medios', t: 'Ocupados por cuenta propia', u: '%', w: 'pob', dir: 'neu', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_trab_familiar', a: 'medios', t: 'Trabajadores familiares', u: '%', w: 'pob', dir: 'bad', res: true, src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_sup_sin_titulo', a: 'medios', t: 'Superficie agropecuaria sin título de propiedad', u: '%', w: 'sup', dir: 'bad', res: true, src: 'Censo Agropecuario 2024 del INEC, procesado en la base de datos del MEF' },
+    { k: 'explot_ganado', a: 'medios', t: 'Explotaciones con ganado vacuno', u: '', w: null, dir: 'neu', src: 'Censo Agropecuario 2024 del INEC, procesado en la base de datos del MEF' },
+    { k: 'pct_nacio_mismo_lugar', a: 'medios', t: 'Su madre vivía en el mismo lugar poblado al nacer', u: '%', w: 'pob', dir: 'neu', src: 'Censo 2023 del INEC, procesado en la base de datos del MEF' },
   ];
   const INDK = Object.fromEntries(IND.map((i) => [i.k, i]));
 
@@ -76,7 +76,7 @@
 
   // Cifras del censo de la ACP (LBSD, ERM, enero 2025, datos al 11 dic 2024).
   const LBSD = {
-    pobreza: { t: 'Ingreso de los hogares censados por la ACP', li: ['Ingreso mensual promedio del jefe de hogar: B/. 285.60 en el área del lago y B/. 191.86 en las áreas de obras conexas.', 'Las jefas de hogar ganan menos: B/. 178.03 y B/. 99.75.', 'La ACP no publicó el IPM por hogar; hay que calcularlo con sus microdatos.'] },
+    pobreza: { t: 'Ingreso de los hogares censados por la ACP', li: ['Ingreso mensual promedio del jefe de hogar: B/. 285.60 en el área del lago y B/. 191.86 en las áreas de obras conexas.', 'Las jefas de hogar ganan menos: B/. 178.03 y B/. 99.75.', 'La pobreza y el IPM los publica el MEF; para tener el IPM por hogar en el área del lago, el MEF necesita los microdatos de este censo.'] },
     vivienda: { t: 'Viviendas censadas por la ACP', li: ['1,073 viviendas identificadas y 671 censadas; 402 sin encuesta, 147 de ellas por rechazo.', '2.96 personas por hogar y 32% de hogares unipersonales.', 'Las tablas de materiales, alumbrado y combustible no están en el informe público.'] },
     agua: { t: 'Agua en los hogares censados por la ACP', li: ['Acueducto rural: 42.6% de los hogares en el área del lago y 30.5% en las obras conexas.', 'Pozos: 14.0% y 28.3%.', 'El 43.6% usa agua con poco o ningún tratamiento.'] },
     educacion: { t: 'Educación en el censo de la ACP', li: ['96% de alfabetismo en personas de 15 años y más; 24.3% estudia actualmente.', 'Solo el 46.4% de los estudiantes asiste a una escuela de su propia comunidad.', '21 escuelas con 922 estudiantes en el área censada.'] },
@@ -135,6 +135,8 @@
         const note = top ? `<div class="muted" style="margin-top:2px">${i.dir === 'good' ? 'Más bajo' : 'Más alto'} del área del proyecto: ${esc(top.corregimiento)} (${esc(top.distrito)}), ${fmt(i, top[i.k])}</div>` : '';
         return `<div class="bar-ind"><div class="t">${esc(i.t)}</div>${rows}${note}</div>`;
       }).join('');
+      const srcs = [...new Set(inds.map((i) => i.src))];
+      if (srcs.length) $('#' + id).insertAdjacentHTML('beforeend', `<div class="muted fuente" style="margin-top:6px">Fuente: ${srcs.map(esc).join('; ')}.</div>`);
       const L = LBSD[a];
       $('#t-' + id.slice(2)).innerHTML = `<div class="acp"><b>${esc(L.t)}</b><ul>${L.li.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><div class="muted" style="margin-top:6px">Fuente: LBSD del tramo medio, ACP/ERM (enero 2025).</div></div>`;
     });
@@ -335,10 +337,10 @@
     ];
     $('#convenio').innerHTML = `<table>${CONV.map(([a, b]) => `<tr><td style="vertical-align:top;white-space:nowrap"><b>${esc(a)}</b></td><td>${esc(b)}</td></tr>`).join('')}</table>`;
     const FU = [
-      ['Datos de los distritos alrededor de Río Indio (Excel base: mapa de pobreza MEF–Banco Mundial 2023, IPM por corregimiento, Censo 2023, MEDUCA 2026, MINSA 2024, MIDES 2024, Censo Agropecuario 2024, INEC)', null],
+      ['Base de datos del MEF: datos de los distritos alrededor de Río Indio (mapa de pobreza por ingreso 2023, IPM por corregimiento 2023, Censo 2023, MEDUCA 2026, MINSA 2024, MIDES 2024, Censo Agropecuario 2024)', null],
       ['ACP/ERM, Actualización de la Línea Base Socioeconómica Detallada del tramo medio (enero 2025)', 'https://pancanal.com/wp-content/uploads/2025/05/Censo-Socioeconomico-detallado-al-11-de-diciembre-2024.pdf'],
       ['ACP, presentación del proyecto Río Indio (agosto 2025): comunidades con impacto, caminos y programas', 'https://pancanal.com/wp-content/uploads/2025/08/Rev-NCayuco_Agosto2025.pdf'],
-      ['MIDES/PNUD, Índice de Pobreza Multidimensional por corregimiento 2023', 'https://www.undp.org/sites/g/files/zskgke326/files/2024-05/undp-pa-correginf.pdf'],
+      ['MEF, Índice de Pobreza Multidimensional por corregimiento 2023 (con MIDES, INEC y PNUD)', 'https://www.undp.org/sites/g/files/zskgke326/files/2024-05/undp-pa-correginf.pdf'],
       ['MEF, Índice de Pobreza Multidimensional de Panamá 2025', 'https://www.mef.gob.pa/wp-content/uploads/2026/08/Informe-del-Indice-de-Pobreza-Multidimensional-de-Panama2025.pdf'],
       ['TVN, polígono de influencia (Decreto Ejecutivo No. 4 del MIVIOT, agosto 2025)', 'https://www.tvn-2.com/nacionales/rio-indio-area-poligono-influencia-ministerio-de-vivienda-canal-de-panama_1_2203010.html'],
       ['La Estrella de Panamá, sitios de reasentamiento y primeras reubicaciones (agosto 2026)', 'https://www.laestrella.com.pa/panama/nacional/la-acp-preve-primeras-reubicaciones-por-rio-indio-a-finales-de-2027-GF24657706'],

@@ -2,7 +2,7 @@
 
 Sitio estático (HTML, CSS y d3) para la reunión MEF–ACP. Tiene tres pestañas:
 
-- **Resumen**: situación de partida de los corregimientos del polígono del proyecto, organizada por pobreza e ingreso, vivienda, agua y saneamiento, educación, salud y medios de vida, con las cifras del censo de la ACP (LBSD 2024) al lado.
+- **Resumen**: situación de partida de los corregimientos del polígono del proyecto, organizada por pobreza e ingreso, vivienda, agua y saneamiento, educación, salud y medios de vida. Pobreza, IPM, vivienda y servicios vienen de la base de datos del MEF; las cifras del censo de la ACP (LBSD 2024) van al lado.
 - **Mapa social**: mapa de corregimientos en tres cortes (situación actual, prevista y verificada), ficha por corregimiento y tabla de las comunidades con impacto según la ACP, cruzadas con el Censo 2023.
 - **Datos para la ACP**: lista de datos a solicitar, opciones de piloto, elementos del convenio y fuentes.
 
